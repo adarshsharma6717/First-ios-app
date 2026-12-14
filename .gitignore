@@ -1,0 +1,12 @@
+# Xcode build products and user-specific state
+build/
+DerivedData/
+*.xcuserstate
+xcuserdata/
+*.xcarchive
+
+# Swift Package Manager
+.build/
+
+# macOS
+.DS_Store
